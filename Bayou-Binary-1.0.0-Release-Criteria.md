@@ -74,7 +74,7 @@ Assert `real` duration below 2.0 seconds.
 
 ## B.7: Verify example_inputs synthesis results
 
-Ensure each example input program `./synthesis' invocation produces non-empty result.
+Ensure each example input program `./synthesis` invocation produces non-empty result.
 
 Method
 
