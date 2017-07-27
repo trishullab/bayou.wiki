@@ -102,37 +102,7 @@ Assert displayed result contains at least one program.
 
 Assert displayed result contains at least one program.
 
-## B.8: Verify example_inputs synthesis results
-
-Ensure each example input program `./synthesis' invocation produces non-empty result.
-
-Method
-
-    $  ./synthesize.sh example_inputs/TestBluetooth.java
-
-Assert displayed result contains at least one program.
-
-    $  ./synthesize.sh example_inputs/TestCamera.java
-
-Assert displayed result contains at least one program.
-
-    $  ./synthesize.sh example_inputs/TestDialog.java
-
-Assert displayed result contains at least one program.
-
-    $  ./synthesize.sh example_inputs/TestIO.java
-
-Assert displayed result contains at least one program.
-
-    $  ./synthesize.sh example_inputs/TestSpeech.java
-
-Assert displayed result contains at least one program.
-
-    $  ./synthesize.sh example_inputs/TestWifi.java
-
-Assert displayed result contains at least one program.
-
-## B.9: Verify example_inputs synthesis latency
+## B.8: Verify example_inputs synthesis latency
 
 Ensure each example input program `./synthesis' invocation does not exceed 2.0 seconds on test bed hardware. 
 
@@ -162,7 +132,7 @@ Assert `real` duration below 2.0 seconds.
 
 Assert `real` duration below 2.0 seconds.
 
-## B.10: Verify logs created
+## B.9: Verify logs created
 
 Ensure Java and Python process writing to log files.
 
@@ -176,7 +146,7 @@ Assert result is non-empty.
 
 Assert result is non-empty.
 
-## B.11: Verify Bayou shutdown
+## B.10: Verify Bayou shutdown
 
 Ensure Bayou can be stopped.
 
