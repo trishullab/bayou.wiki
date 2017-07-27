@@ -10,7 +10,7 @@ Assert no errors or warnings.
 
 ## S.2: Verify that Java source passes unit tests.    
 
-  $ mvn -f ./tool_files/maven_3_3_9/bayou/pom.xml test
+    $ mvn -f ./tool_files/maven_3_3_9/bayou/pom.xml test
 
 Assert all tests pass.
 
