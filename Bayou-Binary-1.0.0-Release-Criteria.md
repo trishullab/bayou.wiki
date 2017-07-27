@@ -134,7 +134,7 @@ Assert `real` duration below 2.0 seconds.
 
 ## B.9: Verify logs created
 
-Ensure Java and Python process writing to log files.
+Ensure Java and Python processes writing to log files.
 
 Method
 
