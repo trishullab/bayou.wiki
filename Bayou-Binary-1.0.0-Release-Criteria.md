@@ -38,7 +38,7 @@ Assert no error messages displayed.
 
 Assert no error messages displayed.
 
-## B.4: Verify startup.
+## B.4: Verify startup
 
 Ensure Bayou can launch as a background process.
 
