@@ -142,7 +142,7 @@ Method
 
 Assert result is non-empty.
 
-   $ grep INFO ./logs/ast_server.log
+    $ grep INFO ./logs/ast_server.log
 
 Assert result is non-empty.
 
