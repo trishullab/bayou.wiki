@@ -20,7 +20,7 @@ Assert value is 8.
 
 Assert value is 8.
 
-## B.3: Verify dependency install.
+## B.3: Verify dependency install
 
 Ensure dependency scripts install required packages on both Linux and Mac.
 
@@ -52,7 +52,7 @@ Assert output concludes with
                 Bayou Ready            
     ===================================
 
-## B.5: Verify default synthesis results.
+## B.5: Verify default synthesis results
 
 Ensure no-arg `synthesize.sh` invocation produces non-empty result.
 
@@ -72,7 +72,7 @@ Method
 
 Assert `real` duration below 2.0 seconds.
 
-## B.7: Verify example_inputs synthesis results.
+## B.7: Verify example_inputs synthesis results
 
 Ensure each example input program `./synthesis' invocation produces non-empty result.
 
@@ -102,7 +102,7 @@ Assert displayed result contains at least one program.
 
 Assert displayed result contains at least one program.
 
-## B.8: Verify example_inputs synthesis results.
+## B.8: Verify example_inputs synthesis results
 
 Ensure each example input program `./synthesis' invocation produces non-empty result.
 
@@ -162,7 +162,7 @@ Assert `real` duration below 2.0 seconds.
 
 Assert `real` duration below 2.0 seconds.
 
-## B.10: Verify logs created.
+## B.10: Verify logs created
 
 Ensure Java and Python process writing to log files.
 
@@ -176,7 +176,7 @@ Assert result is non-empty.
 
 Assert result is non-empty.
 
-## B.11: Verify Bayou shutdown.
+## B.11: Verify Bayou shutdown
 
 Ensure Bayou can be stopped.
 
