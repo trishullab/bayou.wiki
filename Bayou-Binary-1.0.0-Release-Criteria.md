@@ -104,7 +104,7 @@ Assert displayed result contains at least one program.
 
 ## B.8: Verify example_inputs synthesis latency
 
-Ensure each example input program `./synthesis' invocation does not exceed 2.0 seconds on test bed hardware. 
+Ensure each example input program `./synthesis` invocation does not exceed 2.0 seconds on test bed hardware. 
 
 Method
 
