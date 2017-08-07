@@ -20,6 +20,6 @@ Ensure all non-empty files have the Apache License applied.
 
 Method
 
-    $ grep -r -L Copyright ./src/
+    $ grep -r -L Copyright ./src/ | grep -v .json | grep -v /__init__.py | grep -v /.gitignore| grep -v /src/main/resources/model/ | grep -v /README.md | grep -v /src/main/resources/artifacts/
 
 Ensure result is empty.
