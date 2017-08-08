@@ -44,7 +44,7 @@ Ensure Bayou can launch as a background process.
 
 Method
 
-    $ ./start_bayou &
+    $ ./start_bayou.sh &
 
 Assert output concludes with
 
