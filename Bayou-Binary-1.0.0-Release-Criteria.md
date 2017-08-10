@@ -92,7 +92,22 @@ Assert displayed result contains at least one program.
 
 Assert displayed result contains at least one program.
 
-## B.7: Verify logs created
+## B.7: Verify synthesize.sh help message
+
+Ensure `./sythnesize.sh --help` produces the correct output
+
+Method
+
+    $ ./synthesize.sh --help
+
+Assert output is:
+
+    usage: synthesize.sh [OPTION]... [FILE]
+    -help,--help              print this message
+    -p,--num_programs <arg>   the maximum number of programs to return
+    -s,--num_samples <arg>    the number of asts to sample from the model
+
+## B.8: Verify logs created
 
 Ensure Java and Python processes writing to log files.
 
